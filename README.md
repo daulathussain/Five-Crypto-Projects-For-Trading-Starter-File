@@ -2,6 +2,12 @@
 
 ![alt text](https://www.daulathussain.com/wp-content/uploads/2026/12/Build-5-Crypto-Projects-Market-Analysis-Bot-Price-Alerts-Credit-Alerts-Wallet-Tracker-Real-Time-Data.jpg)
 
+- [Final Source Code](https://www.theblockchaincoders.com/sourceCode/build-5-crypto-projects-or-market-analysis-bot-price-alerts-credit-alerts-wallet-tracker-and-real-time-data)
+
+#### Setup Video
+
+- [Final Code Setup video]()
+
 ## Project Overview
 
 Build 5 Crypto Projects | Market Analysis Bot, Price Alerts, Credit Alerts, Wallet Tracker & Real-Time Data
