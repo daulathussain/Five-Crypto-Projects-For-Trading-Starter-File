@@ -10,7 +10,7 @@
 
 ## Source Code
 
-- GET: [Create-Real-Time-Crypto-Market-Dashboard-Source-Code](https://github.com/daulathussain/Create-Real-Time-Crypto-Market-Dashboard-Source-Code)
+- [Create-Real-Time-Crypto-Market-Dashboard-Source-Code](https://github.com/daulathussain/Create-Real-Time-Crypto-Market-Dashboard-Source-Code)
 
 
 ## Project Overview
